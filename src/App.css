@@ -1,0 +1,8 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.token-result {
+  max-width: 500px;
+}
